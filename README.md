@@ -48,6 +48,8 @@ If for some reason the executable doesn't work for you, the patched files are bu
 
 The Leaf jingle isn't included in the official release, but even a YouTube rip would do the job.
 
+Once you're done, make sure you run `_inmmcnf.exe` at least once to generate the registry entries the program seeks.
+
 ## Credits
 
 * Her-Saki's [toheart-tools](https://github.com/Her-Saki/toheart-tools), [TH-Repack-Tools](https://github.com/Her-Saki/TH-Repack-Tools) and [ScriptDatabase](https://github.com/Her-Saki/ScriptDatabase) repositories for the tooling and initial translation pass.
