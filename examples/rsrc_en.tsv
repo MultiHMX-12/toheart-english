@@ -1,0 +1,38 @@
+# English for the To Heart EXE's Windows text (tools/rsrcpatch.py, tools/exemenu.py).
+# kind <TAB> Japanese <TAB> English     (\n = new line; empty English = left as it is)
+#   menu: the menu bar and dialogs, by exact match
+#   win:  the window caption and message boxes: the string containing the Japanese is replaced
+#         in place (it may only grow into the padding that follows it)
+menu	画面ｻｲｽﾞ(&D)	
+menu	Full Screen(&F)	
+menu	Window(&W)	
+menu	環境設定(&C)	
+menu	音楽演奏(&B)	
+menu	音楽フェード(&F)	
+menu	ＰＣＭ演奏(&P)	
+menu	見た文章は速く(&S)	
+menu	マウス移動(&M)	
+menu	桜/雨(&W)	
+menu	日時表示速く(&C)	
+menu	選択肢まで進む(&S)	
+menu	ﾍﾙﾌﾟ(&H)	
+menu	ﾊﾞｰｼﾞｮﾝ情報(&V)	
+menu	終了(&Q)	
+menu	環境設定	
+menu	音楽演奏	
+menu	ＰＣＭ演奏	
+menu	見た文章は速く	
+menu	マウス移動	
+menu	ＴｏＨｅａｒｔ	
+menu	漢字データを作成します	
+menu	次に起動した時に、このメッセージを表示しない	
+menu	当ソフトは２５６色モードでの起動を推奨します。\n動作が遅いときは２５６色モードに変更してから再起動して下さい。	
+win	Vol.3 「Ｔｏ Ｈｅａｒｔ」	
+win	Vol.3 のﾊﾞｰｼﾞｮﾝ情報	
+win	Version 3.00	
+win	終了します。\nよろしいですか？	
+win	メモリが足りません	
+win	ウィンドウの作成に失敗しました。	
+win	デバイスがオープンできません。	
+win	のＣＤをセットして下さい	
+win	」が実行できません	

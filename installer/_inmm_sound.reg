@@ -1,0 +1,26 @@
+REGEDIT4
+
+; To Heart English patch, No-CD music: _inmm.dll plays every common audio type
+; (and any other file) through DirectShow. Double-click to import (Windows),
+; or: wine regedit /S _inmm_sound.reg (launch.sh does it for you).
+
+[HKEY_CURRENT_USER\Software\irori\_inmm.dll]
+"Enabled"=dword:00000001
+
+[HKEY_CURRENT_USER\Software\irori\_inmm.dll\Player]
+"cddrive"=dword:00000000
+"cdplayer"=dword:00000000
+"default"=dword:00000006
+"FileMask0"="*.flac|*.mp3|*.ogg|*.oga|*.opus|*.wav|*.wma|*.m4a|*.aac|*.ape|*.wv|*.mpc|*.tta|*.mp2|*.aif|*.aiff"
+"Player0"=dword:00000006
+"FileMask1"="*.mid|*.rmi"
+"Player1"=dword:00000000
+"FileMask2"=""
+"Player2"=dword:00000000
+"FileMask3"=""
+"Player3"=dword:00000000
+"FileMask4"=""
+"Player4"=dword:00000000
+"FileMask5"=""
+"Player5"=dword:00000000
+

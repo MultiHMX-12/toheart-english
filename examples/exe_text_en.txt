@@ -1,0 +1,189 @@
+# English text for the To Heart EXE menus (in-engine glyph text). Used by exemenu.py.
+# Format:  VA <TAB> English <TAB> # original Japanese
+#  * VA is the address of the original text block in originals/LVNS3_half.exe.
+#  * Positioning opcodes of the original block (b9 x / ba y) are kept. To override the
+#    x position write {x=NN} at the start of the English (NN in 8 px units, hex), {x=} removes it.
+#  * Usable characters: A-Z a-z 0-9 space ( ) ? ! : - . , ' " * % / &
+#  * Lines whose English is empty keep the Japanese; "=" keeps the original glyphs (to move
+#    a block with {x=NN} only).
+#  * Text ends must stay left of x = 592 px: from there the renderer breaks the line before any
+#    character except punctuation.
+#
+# --- title menu
+42c730		# ゲームを始める
+42c744		# しおりの初期化
+42c758		# 思い出のアルバム
+42c76c		# フォント変更
+42c77c		# 終了する
+42c810		# 続きから始める
+42c824		# 初めから始める
+42c838		# お　　ま　　け
+42c84c		# お　ま　け　２
+# --- save slots
+42c7ac		# しおり　１
+42c7bc		# しおり　２
+42c7cc		# しおり　３
+42c7dc		# しおり　４
+42c7ec		# しおり　５
+# --- in-game (right-click) menu
+42c870		# 文字を消す
+42c880		# ロードする
+42c890		# セーブする
+42c8a0		# シナリオ回想
+42c8b0		# 名前変更
+42c8bc		# フォント変更
+42c8cc		# アルバムに追加
+42c8e0		# ゲーム終了
+42c8f0		# １つ前の選択肢に戻る
+42c908		# 好感度チェック
+# --- messages
+42c944		# ロードします
+42c954		# セーブします
+42c964		# １つ前の選択肢に戻ります
+42c984		# ゲームを終了します
+42c99c		# セーブ終了しました
+42c9b4		# アルバムに追加します
+42c9d0		# アルバムに追加しました
+42c9ec		# アルバムはいっぱいです
+42ca08		# アルバムを初期化します
+42ca24		# アルバムを初期化しました
+42ca40		# 既に同じ写真があります
+42ca5c		# よろしいですか？
+42ca70		# はい
+42ca78		# いいえ
+# --- music source
+42caa4		# ＭＩＤＩ音源
+42cab4		# ＦＭ音源
+42cac0		# 音源なし
+# --- save / load / reset
+42cad8		# ロードするしおりを選択して下さい
+42cafc		# セーブするしおりを選択して下さい
+42cb20		# 初期化するしおりを選択して下さい
+42cb44		# 全てのしおりを初期化します
+42cb68		# 初期化終了しました
+# --- album menus
+42cb8c		# アルバムを見る
+42cba0		# アルバムの整理
+42cbb4		# アルバムの初期化
+42cbc8		# 日付の表示
+42cbd8		# ＣＧ達成率
+42cbe8		# アルバムを終了
+42cc14		# 前の絵を見る
+42cc24		# 次の絵を見る
+42cc34		# ページ
+42cc40		# 日付表示
+42cc4c		# アルバムから削除
+42cc60		# アルバムを終了
+42cc8c		# 日付順に整理
+42cc9c		# 女の子順に整理
+42ccb0		# 種類順に整理
+42cccc		# アルバム
+42ccd8		# 枚目／
+42cce4		# 枚中  (page counter reads "Album 3/10")
+42ccec		# 同じ写真を外しますか？
+42cd08		# 日付を表示しますか？
+42cd20		# アルバムから削除します
+42cd3c		# アルバムから削除しました
+42cd58		# アルバムを整理しました
+42cd74		# 日付：
+42cd80		# 種類：
+42cd8c		# 人物：
+42cd98		# イベント
+42cda4		# ビジュアル
+42cdb4		# Ｈシーン
+42cdc0		# その他
+42cdcc		# 見る
+42d380		# ＣＧ達成率
+42d390		# ％
+# --- album girl list
+42d21c		# 神岸あかり
+42d22c		# 来栖川芹香
+42d23c		# 保科智子
+42d248		# 長岡志保
+42d254		# 松原葵
+42d260		# マルチ
+42d26c		# 姫川琴音
+42d278		# 宮内レミィ
+42d288		# アルバムを見る
+42d29c		# アルバム初期化
+42d2d8		# イベントビジュアル
+42d2f0		# Ｈシーンビジュアル
+# --- weekdays (save slots / album)
+42d310		# 日曜日
+42d31c		# 月曜日
+42d328		# 火曜日
+42d334		# 水曜日
+42d340		# 木曜日
+42d34c		# 金曜日
+42d358		# 土曜日
+42d1ec		# データがありません
+# --- music mode
+42cdd4		# 音楽モード
+42cdf4		# 演奏中の曲
+42ce04		# 選択中の曲
+42ce14		# 作曲・編曲
+42ce24		# 下川　直哉
+42ce34		# 石川　真也
+42ce44		# 中上　和英
+42ce54		# 下川・中上
+42ce64		# 高橋・石川
+42ce88		# 前の曲
+42ce98		# 演奏
+42cea4		# 停止
+42ceb0		# 次の曲
+# --- song titles
+42ced0		# Ｌｅａｆ
+42cedc		# ブランニューハート
+42cef4		# お名前何てーの？
+42cf08		# 新緑の草原
+42cf18		# サンシャインＤａｙ
+42cf30		# 春風にのせて
+42cf40		# ときめきシンパシー
+42cf58		# あなたの横顔
+42cf68		# お嬢様はエレガント
+42cf80		# 彼女の憂鬱
+42cf90		# マイ・フレンド
+42cfa4		# 晴れのちＶサイン
+42cfb8		# 夢見るロボット
+42cfcc		# 言えないチカラ
+42cfe0		# Ｓｍｉｌｉｎｇ
+42cff4		# なんて愉快！
+42d004		# ＤｏＴａＢａＴａ
+42d018		# カッコ悪ぅ
+42d028		# 暮れゆく陽
+42d038		# 輝き
+42d040		# 召喚
+42d048		# テクニカルパワー
+42d05c		# カラオケ
+42d068		# 「痕」シネマ
+42d078		# セバスチャン
+42d088		# 長瀬開発主任
+42d098		# 魔女の秘術
+42d0a8		# ストレイン
+42d0b8		# ふたりの午後
+42d0c8		# エターナルラブ
+42d0dc		# フレンチキス
+42d0ec		# オルゴール
+42d0fc		# 風がくれたおやすみ
+42d114		# あたらしい予感
+# --- name entry screen (labels; the character grid itself is not translated)
+42f178		# ← (moved left so "Default" ends before x 592)
+42f184		# →
+42f118		# 　苗　字　：
+42f12c		# 　名　前　：
+42f140		# あ　だ　名：
+42f154		# 名前の読み：
+42f190		# 削除 (delete a character)
+42f19c		# 標準 (restore the default name)
+42f1b8		# かな (letters/kana page)
+42f1c4		# 漢字 (kanji by reading)
+42f1d0		# 画数 (kanji by stroke count)
+42f1dc		# 決定
+# --- default player names (up to 12 letters; more than 6 are stored as letter pairs; empty = keep the Japanese default).
+#     Only untranslated (Japanese) scenes and the save-slot nickname show these: the English
+#     scripts spell the names out.
+#     The two readings (hiragana: Akari, and the stutter "H-Hiroyuki"; katakana: Lemmy) are
+#     always the first name: the name screen no longer asks for them.
+name.surname		# 藤田 Fujita: "Fujita-kun" from classmates, Tomoko, Kotone, Rio
+name.given		# 浩之 Hiroyuki: Akari ("Hiroyuki-chan"), Masashi, Multi, Lemmy (reading)
+name.nickname		# ヒロ Hiro: Shiho

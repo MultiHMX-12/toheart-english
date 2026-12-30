@@ -1,0 +1,12 @@
+/originals/
+/script/
+/build/
+/out/
+/game/
+/todo.txt
+/exe_text_en.txt
+/rsrc_en.tsv
+/line_fixes.txt
+/installer/ostcopy.exe
+/installer/files/
+__pycache__/
